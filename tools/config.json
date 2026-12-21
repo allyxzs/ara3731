@@ -1,0 +1,33 @@
+{
+ "n": 3731,
+ "name": "Sun & Daylight Date Offset Calculator",
+ "function": "adds days across daylight cycles from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#fb923c",
+ "layout": "grid",
+ "port": 37310,
+ "defaults": [
+  15.0,
+  365.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  15.0,
+  1.0,
+  8760.0,
+  52.14
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"#fb923c\"/><path d=\"M60 10 V26 M60 94 V110 M10 60 H26 M94 60 H110 M24 24 L36 36 M84 84 L96 96 M96 24 L84 36 M36 84 L24 96\" stroke=\"#fb923c\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
